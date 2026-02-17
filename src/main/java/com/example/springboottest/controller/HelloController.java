@@ -1,5 +1,4 @@
 package com.example.springboottest.controller;
-
 import com.example.springboottest.HelloRequest;
 import com.example.springboottest.Message;
 import org.springframework.web.bind.annotation.GetMapping;

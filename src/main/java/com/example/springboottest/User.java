@@ -1,8 +1,13 @@
 package com.example.springboottest;
-
+import jakarta.persistence.*;
+@Entity //Breytum user klasanum í entity þ.a þetta verður database fyrir users
 public class User {
+    @id
+    @GeneratedValue(strategy = GenerationType.IDENTITY) //auto incrementa id-in
     private Long id;
+
     private String name;
+
     public User(){
 
     }
